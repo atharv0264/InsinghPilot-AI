@@ -1,0 +1,15 @@
+Date,Product,Category,Region,Orders,Revenue,Quantity
+2026-01-01,Laptop,Electronics,North,120,72000,120
+2026-01-05,Phone,Electronics,South,180,90000,180
+2026-01-10,Chair,Furniture,West,90,27000,90
+2026-02-02,Laptop,Electronics,North,100,60000,100
+2026-02-07,Phone,Electronics,South,160,80000,160
+2026-02-12,Chair,Furniture,West,110,33000,110
+2026-03-03,Laptop,Electronics,North,75,45000,75
+2026-03-08,Phone,Electronics,South,145,72500,145
+2026-03-15,Chair,Furniture,West,105,31500,105
+2026-03-20,Desk,Furniture,East,60,24000,60
+2026-04-01,Laptop,Electronics,North,70,42000,70
+2026-04-06,Phone,Electronics,South,130,65000,130
+2026-04-11,Chair,Furniture,West,115,34500,115
+2026-04-18,Desk,Furniture,East,65,26000,65
